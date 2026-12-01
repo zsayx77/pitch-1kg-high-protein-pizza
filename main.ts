@@ -11,12 +11,12 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 const pitch =
   "One kilo of pizza, 134 g of protein — and it still eats like pizza. " +
   "The base is 300 g Greek yogurt folded into 250 g self-raising flour with one egg: " +
-  "soft inside, golden and crisp at the edges. " +
-  "Over it, 120 g tomato passata, 150 g reduced-fat mozzarella that actually stretches, " +
-  "30 g Parmesan, and 100 g sliced grilled chicken. " +
-  "Bake 12 minutes at 220°C in a home oven, slice into four, and every quarter carries about 33 g of protein. " +
-  "No protein powder, no weird flour, nothing you can't buy at the supermarket — " +
-  "just a whole kilo of proper pizza that happens to work as hard as your workout.";
+  "blistered and golden at the edges, soft and chewy inside. " +
+  "On it, 120 g tomato passata, 150 g reduced-fat mozzarella that stretches, " +
+  "30 g Parmesan, and 100 g grilled chicken. " +
+  "Bake 12 minutes at 220°C in a home oven, slice into four — about 33 g of protein a quarter. " +
+  "No protein powder, no weird flour, nothing beyond the supermarket — " +
+  "just a whole kilo of proper pizza — crisp, cheesy, properly filling — with 134 g of protein built in.";
 
 if (pitch.length < 1 || pitch.length > 600) {
   throw new Error(`pitch is ${pitch.length} characters, gate allows 1-600`);
